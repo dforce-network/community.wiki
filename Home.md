@@ -19,7 +19,7 @@
 
 |            | address                                        | link                                                                                       |
 |:---------- |:---------------------------------------------- |:------------------------------------------------------------------------------------------ |
-| *Signer D* | 0x84F969C155EBc16b86f3b1eC8c845423A614149c     | [link](https://etherscan.io/address/0x84F969C155EBc16b86f3b1eC8c845423A614149c)            |
-| *Signer E* | 0xea0Be797BA091480c5AE8339F57bA77081dc0372     | [link](https://etherscan.io/address/0xea0Be797BA091480c5AE8339F57bA77081dc0372)            |
+| *Signer E* | 0x84F969C155EBc16b86f3b1eC8c845423A614149c     | [link](https://etherscan.io/address/0x84F969C155EBc16b86f3b1eC8c845423A614149c)            |
+| *Signer F* | 0xea0Be797BA091480c5AE8339F57bA77081dc0372     | [link](https://etherscan.io/address/0xea0Be797BA091480c5AE8339F57bA77081dc0372)            |
 | *Signer Y* | 0xf1C7A14Ebe9df10aCB6e3846e9293EDB6870bf93     | [link](https://etherscan.io/address/0xf1C7A14Ebe9df10aCB6e3846e9293EDB6870bf93)            |
 | Arbitrum   | 0xC097EA3EA6d6851e8C274ACE6373107C5A253F62 | [link](https://arbiscan.io/address/0xC097EA3EA6d6851e8C274ACE6373107C5A253F62)             |
